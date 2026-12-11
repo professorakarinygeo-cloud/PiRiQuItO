@@ -11,7 +11,7 @@ npx expo start
 
 ## APK
 
-A workflow `.github/workflows/museu-android.yml` compila um APK no GitHub Actions após mudanças na pasta `museu-piriquito/` na branch principal. Baixe o artefato `museu-piriquito-apk` na execução da workflow. Alternativamente, use `npx eas-cli build -p android --profile preview` (requer conta Expo).
+A workflow `.github/workflows/museu-android.yml` compila um APK de depuração instalável no GitHub Actions após mudanças na pasta `museu-piriquito/` na branch principal. Baixe o artefato `museu-piriquito-apk` na execução da workflow. Alternativamente, use `npx eas-cli build -p android --profile preview` (requer conta Expo).
 
 ## IPA
 
