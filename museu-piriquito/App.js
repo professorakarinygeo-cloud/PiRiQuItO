@@ -2,7 +2,7 @@ import React, {useEffect,useMemo,useState} from 'react';
 import {SafeAreaView,View,Text,TextInput,TouchableOpacity,FlatList,ScrollView,Image,Alert,StatusBar,StyleSheet} from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import * as ImagePicker from 'expo-image-picker';
-import * as FileSystem from 'expo-file-system';
+import * as FileSystem from 'expo-file-system/legacy';
 import {CameraView,useCameraPermissions} from 'expo-camera';
 
 const PURPLE='#a87aff',BG='#100d19',PANEL='#20192f',TXT='#f7f0ff',CATEGORIES=['Arqueologia','Numismática','Tecnologia','Geologia','História','Outros'];
