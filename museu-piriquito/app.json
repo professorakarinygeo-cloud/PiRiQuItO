@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Museu Piriquito",
+    "slug": "museu-piriquito",
+    "scheme": "museupiriquito",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "br.com.piriquito.museu"
+    },
+    "android": {
+      "package": "br.com.piriquito.museu",
+      "permissions": [
+        "CAMERA"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#151024"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
